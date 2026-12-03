@@ -1,0 +1,26 @@
+[project]
+name = "transactional-demand-models"
+version = "1.0.0"
+description = "Demand models built from transactional data of a hardware distributor, and the effect of the COVID-19 pandemic on them (CACIC 2025 paper code)."
+readme = "README.md"
+license = "MIT"
+authors = [
+    { name = "Isaias Cáceres" },
+    { name = "Maximiliano Amarilla" },
+    { name = "Luis Richer" },
+]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "dbfread==2.0.7",
+    "ipykernel==6.29.5",
+    "jupyterlab==4.4.10",
+    "matplotlib==3.9.4",
+    "nbconvert==7.16.6",
+    "numpy==1.26.4",
+    "pandas==2.2.3",
+    "scikit-learn==1.5.2",
+    "seaborn==0.13.2",
+]
+
+[tool.uv]
+package = false

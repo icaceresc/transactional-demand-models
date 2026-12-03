@@ -1,0 +1,13 @@
+dataset,pandemic_months,outlier_filter,model,skus_won,skus_won_r2_ge_0.6
+N_48_P,included,none,KNN,2578,298
+N_48_P,included,none,Quadratic,81,9
+N_48_P,included,none,Linear,1,1
+N_48_NP,excluded,none,KNN,2257,248
+N_48_NP,excluded,none,Quadratic,319,83
+N_48_NP,excluded,none,Linear,7,7
+F_48_P,included,IQR,KNN,2546,270
+F_48_P,included,IQR,Quadratic,90,9
+F_48_P,included,IQR,Linear,24,24
+F_48_NP,excluded,IQR,KNN,2175,240
+F_48_NP,excluded,IQR,Quadratic,364,92
+F_48_NP,excluded,IQR,Linear,29,29
