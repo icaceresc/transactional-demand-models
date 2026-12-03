@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Transactional demand models (CACIC 2025 paper code)"
+type: software
+authors:
+  - family-names: "Cáceres"
+    given-names: "Isaias"
+  - family-names: "Amarilla"
+    given-names: "Maximiliano"
+  - family-names: "Richer"
+    given-names: "Luis"
+license: MIT
+repository-code: "https://github.com/icaceresc/transactional-demand-models"
+keywords:
+  - demand forecasting
+  - transactional data
+  - COVID-19
+  - KNN
+  - regression
+preferred-citation:
+  type: conference-paper
+  title: "Construcción de modelos predictivos en el sector ferretero a partir de datos transaccionales: efectos de la pandemia"
+  authors:
+    - family-names: "Cáceres"
+      given-names: "Isaias"
+      affiliation: "Universidad Paraguayo Alemana"
+    - family-names: "Amarilla"
+      given-names: "Maximiliano"
+    - family-names: "Richer"
+      given-names: "Luis"
+  collection-title: "Congreso Argentino de Ciencias de la Computación (CACIC 2025)"
+  year: 2025
